@@ -19,6 +19,13 @@ button, .button { cursor: pointer; text-decoration: none; display: inline-block;
 .tabs a.active { border-bottom: 3px solid #d9480f; font-weight: 600; }
 .route { border-bottom: 1px solid #dde3e9; padding-bottom: 14px; }
 .route h3 { margin-bottom: 0; }
+.route h3 a { color: inherit; text-decoration: none; }
+.route:not(.selected) { cursor: pointer; }
+.route.selected { border-left: 4px solid #d9480f; padding-left: 10px; }
+.track input { border: 0; padding: 4px 0; max-width: 100%; }
+.swatch { display: inline-block; width: 22px; border-top: 4px dashed; vertical-align: middle; margin-right: 8px; }
+.swatch.osm { color: #d9480f; }
+.swatch.gpx { color: #1d4ed8; }
 .grade { margin: 2px 0; font-weight: 600; }
 dl { display: grid; grid-template-columns: auto 1fr; gap: 3px 10px; }
 dt { color: #5c6b7a; }

@@ -1,8 +1,26 @@
+import { loadTrack, type Line } from './gpx.ts';
 import type { CuratedPeak, Peak, Route } from './types.ts';
 
 export interface Data {
   peaks: Map<number, Peak>;
   curated: Map<number, CuratedPeak>;
+  /** OpenStreetMap tracks by route id. */
+  tracks: Map<string, { km: number; lines: Line[] }>;
+}
+
+export interface DrawnTrack {
+  source: 'osm' | 'gpx';
+  lines: Line[];
+}
+
+/** Every line to draw for a route: the OpenStreetMap track and any imported GPX. */
+export function tracksFor(data: Data, routeId: string): DrawnTrack[] {
+  const osm = data.tracks.get(routeId);
+  const gpx = loadTrack(routeId);
+  return [
+    ...(osm ? [{ source: 'osm' as const, lines: osm.lines }] : []),
+    ...(gpx ? [{ source: 'gpx' as const, lines: gpx.lines }] : []),
+  ];
 }
 
 async function getJson(path: string): Promise<any> {
@@ -12,7 +30,11 @@ async function getJson(path: string): Promise<any> {
 }
 
 export async function loadData(): Promise<Data> {
-  const [geo, routes] = await Promise.all([getJson('data/peaks.geojson'), getJson('data/routes.json')]);
+  const [geo, routes, lines] = await Promise.all([
+    getJson('data/peaks.geojson'),
+    getJson('data/routes.json'),
+    getJson('data/tracks.geojson'),
+  ]);
   const peaks = new Map<number, Peak>(
     geo.features.map((f: any) => [
       f.properties.id,
@@ -20,7 +42,10 @@ export async function loadData(): Promise<Data> {
     ]),
   );
   const curated = new Map<number, CuratedPeak>((routes.peaks as CuratedPeak[]).map((p) => [p.id, p]));
-  return { peaks, curated };
+  const tracks: Data['tracks'] = new Map(
+    lines.features.map((f: any) => [f.properties.routeId, { km: f.properties.km, lines: f.geometry.coordinates }]),
+  );
+  return { peaks, curated, tracks };
 }
 
 export function findRoute(data: Data, routeId: string): { peak: Peak; route: Route } | null {

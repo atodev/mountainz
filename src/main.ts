@@ -1,8 +1,9 @@
-import { loadData } from './data.ts';
+import { findRoute, loadData, tracksFor } from './data.ts';
 import { h } from './dom.ts';
 import { createMap } from './map.ts';
 import { renderPanel } from './panel.ts';
 import { renderPlanner } from './planner/page.ts';
+import { loadPlans } from './planner/store.ts';
 import './style.css';
 
 const panel = document.getElementById('panel')!;
@@ -17,13 +18,20 @@ async function start() {
   const map = createMap(document.getElementById('map')!, peaks, (id) => (location.hash = `#/peak/${id}`));
 
   const route = () => {
-    const [, view, id, sub] = location.hash.split('/');
+    const [, view, id, sub, routeId] = location.hash.split('/');
     panel.classList.toggle('wide', view === 'plan' || view === 'saved');
+    // The planner draws the line for its own route.
+    const planned =
+      view === 'plan' ? id : view === 'saved' ? loadPlans().find((p) => p.id === id)?.routeId : undefined;
+    const selected = view === 'peak' && sub === 'route' ? routeId : planned;
+    const tracks = selected && findRoute(data, selected) ? tracksFor(data, selected) : [];
+    map.showTracks(tracks, panel.classList.contains('wide') ? 520 : 380);
     if (view === 'peak') {
       const peak = data.peaks.get(Number(id));
       if (peak) {
-        renderPanel(panel, data, peak, sub === 'conditions' ? 'conditions' : 'routes');
-        map.focus(peak);
+        const tab = sub === 'conditions' ? 'conditions' : 'routes';
+        renderPanel(panel, data, peak, tab, sub === 'route' ? routeId : null, route);
+        if (!tracks.length) map.focus(peak);
         return;
       }
     }

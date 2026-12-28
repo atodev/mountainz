@@ -1,4 +1,5 @@
 import { gradeText, type Data } from './data.ts';
+import { loadTrack, MAX_GPX_BYTES, parseGpx, saveTrack } from './gpx.ts';
 import { h, link, list } from './dom.ts';
 import type { Peak, Route } from './types.ts';
 import { getForecast, type Forecast } from './weather.ts';
@@ -8,7 +9,48 @@ export type Tab = 'routes' | 'conditions';
 const climbNzSearch = (name: string) =>
   `https://climbnz.org.nz/search?search_api_fulltext=${encodeURIComponent(name.split(' / ').at(-1)!)}`;
 
-function routeCard(route: Route) {
+/** Track details and GPX import, shown for the selected route. */
+function trackControls(data: Data, route: Route, refresh: () => void) {
+  const osm = data.tracks.get(route.id);
+  const gpx = loadTrack(route.id);
+  const error = h('p', { class: 'error', role: 'alert' });
+  const file = h('input', { type: 'file', accept: '.gpx,application/gpx+xml' });
+  file.addEventListener('change', async () => {
+    const chosen = file.files?.[0];
+    if (!chosen) return;
+    try {
+      if (chosen.size > MAX_GPX_BYTES) throw new Error('That file is larger than 10 MB.');
+      if (!saveTrack(route.id, parseGpx(await chosen.text(), chosen.name))) {
+        throw new Error('Could not save the track: browser storage is full or unavailable.');
+      }
+      refresh();
+    } catch (e) {
+      error.textContent = (e as Error).message;
+      file.value = '';
+    }
+  });
+
+  return h(
+    'div',
+    { class: 'track' },
+    osm && h('p', {}, h('span', { class: 'swatch osm' }), `OpenStreetMap track, ${osm.km} km one way`),
+    gpx &&
+      h(
+        'p',
+        {},
+        h('span', { class: 'swatch gpx' }),
+        `Your GPX: ${gpx.name} `,
+        h('button', { type: 'button', onclick: () => (saveTrack(route.id, null), refresh()) }, 'Remove'),
+      ),
+    !osm && !gpx && h('p', { class: 'muted' }, 'No mapped track for this route. You can import your own.'),
+    h('label', {}, gpx ? 'Replace GPX ' : 'Import GPX ', file),
+    error,
+    (osm || gpx) && h('p', { class: 'muted' }, 'Lines are indicative only. Do not navigate by them.'),
+  );
+}
+
+function routeCard(data: Data, peak: Peak, route: Route, selected: boolean, refresh: () => void) {
+  const href = `#/peak/${peak.id}/route/${route.id}`;
   const rows: [string, string | null][] = [
     ['Time', route.time],
     ['Hut', route.hut],
@@ -17,13 +59,22 @@ function routeCard(route: Route) {
   ];
   return h(
     'article',
-    { class: 'route' },
-    h('h3', {}, route.name),
+    {
+      class: selected ? 'route selected' : 'route',
+      onclick: (e) => {
+        // Links and controls inside the card keep their own behaviour.
+        if (!selected && !(e.target as Element).closest('a, button, input, label')) location.hash = href;
+      },
+    },
+    h('h3', {}, h('a', { href, 'aria-current': selected ? 'true' : 'false' }, route.name)),
     h('p', { class: 'grade' }, gradeText(route)),
     !route.verified && h('p', { class: 'badge' }, 'Unverified: taken from a search summary, not the source page'),
     h('dl', {}, rows.filter(([, v]) => v).flatMap(([k, v]) => [h('dt', {}, k), h('dd', {}, v!)])),
     route.hazards.length > 0 && list(route.hazards),
     h('p', { class: 'sources' }, 'Source: ', route.sources.flatMap((url, i) => [i ? ', ' : '', link(url, new URL(url).hostname.replace('www.', ''))])),
+    selected && trackControls(data, route, refresh),
+    !selected && h('a', { class: 'button', href }, 'Show on map'),
+    ' ',
     h('a', { class: 'button', href: `#/plan/${route.id}` }, 'Plan this climb'),
   );
 }
@@ -77,7 +128,14 @@ function conditions(peak: Peak, forecast: Forecast) {
   ];
 }
 
-export function renderPanel(el: HTMLElement, data: Data, peak: Peak, tab: Tab) {
+export function renderPanel(
+  el: HTMLElement,
+  data: Data,
+  peak: Peak,
+  tab: Tab,
+  routeId: string | null,
+  refresh: () => void,
+) {
   const curated = data.curated.get(peak.id);
   const body = h('div', { class: 'panel-body' });
   const tabLink = (id: Tab, label: string) =>
@@ -96,10 +154,11 @@ export function renderPanel(el: HTMLElement, data: Data, peak: Peak, tab: Tab) {
     body.append(
       ...(curated?.note ? [h('p', { class: 'note' }, curated.note)] : []),
       ...(curated?.routes.length
-        ? curated.routes.map(routeCard)
+        ? curated.routes.map((r) => routeCard(data, peak, r, r.id === routeId, refresh))
         : [h('p', {}, 'No routes are stored for this peak.')]),
       h('p', {}, link(climbNzSearch(peak.name), 'Search ClimbNZ for this peak')),
     );
+    el.querySelector('.route.selected')?.scrollIntoView({ block: 'nearest' });
     return;
   }
 

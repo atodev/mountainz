@@ -7,11 +7,13 @@ A map of New Zealand peaks with route grades, summit forecasts and a climb plann
     npm test
     npm run build        # static site in dist/
     npm run fetch-peaks  # refresh peaks from OpenStreetMap
+    npm run fetch-tracks # refresh walking tracks from OpenStreetMap
 
 ## Data
 
 - **Peaks:** OpenStreetMap (ODbL). Named peaks of 1500 m or more, plus curated ones. "Climbable" is not something the data records.
 - **Routes:** `public/data/routes.json`, hand-compiled, with source links. `verified` means the source page was read, not that the information is correct or current. Re-run `fetch-peaks` after adding a peak.
+- **Tracks:** walking tracks for four routes from OpenStreetMap (ODbL). Other routes have none; you can import a GPX file, which stays in your browser. Lines are indicative, not for navigation.
 - **Map tiles:** OpenTopoMap (CC-BY-SA).
 - **Weather:** Open-Meteo (CC BY 4.0, free tier is non-commercial only).
 - **Avalanche:** linked, not reproduced.

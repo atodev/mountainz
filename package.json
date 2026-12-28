@@ -8,13 +8,15 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run",
-    "fetch-peaks": "node scripts/fetch-peaks.ts"
+    "fetch-peaks": "node scripts/fetch-peaks.ts",
+    "fetch-tracks": "node scripts/fetch-tracks.ts"
   },
   "dependencies": {
     "maplibre-gl": "^6.23.1"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
+    "happy-dom": "^21.0.4",
     "typescript": "^7.1.2",
     "vite": "^8.4.6",
     "vitest": "^4.1.12"
