@@ -526,6 +526,60 @@
    "note": "Taranaki Maunga is a tupuna for Taranaki Māori. Do not stand on the summit peak, or camp, cook or toilet in the summit area."
   },
   {
+   "id": 7180040516,
+   "name": "Mount Ruapehu",
+   "note": "Iwi ask visitors not to summit the mountains in Tongariro National Park. There is no marked track, all summit routes cross avalanche terrain, and DOC says ice axe and crampons are needed past the snow line. The routes here go to the crater rim; for routes to the high point, search for Tahurangi.",
+   "routes": [
+    {
+     "id": "ruapehu-dome",
+     "name": "Dome Shelter from Whakapapa",
+     "grade": null,
+     "system": "unknown",
+     "time": "Officially 5–7 hours return (7–10 km)",
+     "hours": 7,
+     "months": [],
+     "hut": null,
+     "approach": "Start at Iwikau Village (1,600 m) or Knoll Ridge Cafe (2,020 m).",
+     "hazards": [
+      "Active volcano: check the GeoNet alert level first",
+      "No set route or markers; carry a GPS track in cloud",
+      "DOC advises not going within 700 m of the centre of Crater Lake"
+     ],
+     "sources": [
+      "https://summitpost.org/mount-ruapehu/153697",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/know-before-you-go/volcanic-risk-in-tongariro-national-park/"
+     ],
+     "verified": true,
+     "glacier": false
+    },
+    {
+     "id": "ruapehu-summit-col",
+     "name": "Summit Col from Tūroa",
+     "grade": null,
+     "system": "unknown",
+     "time": "About 1.25–1.5 hours from the top of the ski lifts",
+     "hours": null,
+     "months": [],
+     "hut": null,
+     "approach": "Start from the Tūroa ski field.",
+     "hazards": [
+      "Active volcano: check the GeoNet alert level first",
+      "Soft north-facing snow",
+      "A fall can end in Crater Lake",
+      "DOC advises not going within 700 m of the centre of Crater Lake"
+     ],
+     "sources": [
+      "https://summitpost.org/mount-ruapehu/153697",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/know-before-you-go/volcanic-risk-in-tongariro-national-park/"
+     ],
+     "verified": true,
+     "glacier": false
+    }
+   ]
+  },
+  {
    "id": 2267875635,
    "name": "Tahurangi (Ruapehu)",
    "routes": [
@@ -538,21 +592,69 @@
      "hours": null,
      "months": [],
      "hut": null,
-     "approach": null,
+     "approach": "Start at the top of the highest Tūroa ski lift (2,322 m).",
      "hazards": [
-      "Active volcano: check the alert level first",
-      "Avalanche terrain on all summit routes",
-      "No marked track"
+      "Active volcano: check the GeoNet alert level first",
+      "Steepens to 40–45° below the rim",
+      "Rocks in the run-out if you do not self-arrest"
      ],
      "sources": [
       "https://summitpost.org/mount-ruapehu/153697",
-      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/"
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/know-before-you-go/volcanic-risk-in-tongariro-national-park/"
      ],
      "verified": true,
      "glacier": false
+    },
+    {
+     "id": "ruapehu-west",
+     "name": "West Ridge from the Summit Col",
+     "grade": "1+ or 2",
+     "system": "nz-alpine",
+     "time": null,
+     "hours": null,
+     "months": [],
+     "hut": null,
+     "approach": "Reached past Dome Shelter and round the west side of Crater Lake.",
+     "hazards": [
+      "Active volcano: check the GeoNet alert level first",
+      "Steep, with or without ice",
+      "DOC advises not going within 700 m of the centre of Crater Lake"
+     ],
+     "sources": [
+      "https://summitpost.org/mount-ruapehu/153697",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/know-before-you-go/volcanic-risk-in-tongariro-national-park/"
+     ],
+     "verified": true,
+     "glacier": false
+    },
+    {
+     "id": "ruapehu-traverse",
+     "name": "Crater traverse from Whakapapa",
+     "grade": "1",
+     "system": "nz-alpine",
+     "time": null,
+     "hours": null,
+     "months": [],
+     "hut": null,
+     "approach": "Past Dome Shelter and round the west side of Crater Lake, then up the West Ridge or across to Skyline Ridge.",
+     "hazards": [
+      "Active volcano: check the GeoNet alert level first",
+      "Hidden crevasses",
+      "Soft snow on north-facing slopes at the Summit Col",
+      "DOC advises not going within 700 m of the centre of Crater Lake"
+     ],
+     "sources": [
+      "https://summitpost.org/mount-ruapehu/153697",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/know-before-you-go/volcanic-risk-in-tongariro-national-park/"
+     ],
+     "verified": true,
+     "glacier": true
     }
    ],
-   "note": "Iwi ask visitors not to summit the mountains in Tongariro National Park, and DOC discourages entering summit hazard zones."
+   "note": "Iwi ask visitors not to summit the mountains in Tongariro National Park. There is no marked track, all summit routes cross avalanche terrain, and DOC says ice axe and crampons are needed past the snow line."
   },
   {
    "id": 296288099,
