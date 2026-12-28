@@ -2,9 +2,10 @@ import { gradeText, type Data } from './data.ts';
 import { loadTrack, MAX_GPX_BYTES, parseGpx, saveTrack } from './gpx.ts';
 import { h, link, list } from './dom.ts';
 import type { Peak, Route } from './types.ts';
+import { renderNotes } from './notesTab.ts';
 import { getForecast, type Forecast } from './weather.ts';
 
-export type Tab = 'routes' | 'conditions';
+export type Tab = 'routes' | 'conditions' | 'history' | 'notes';
 
 const climbNzSearch = (name: string) =>
   `https://climbnz.org.nz/search?search_api_fulltext=${encodeURIComponent(name.split(' / ').at(-1)!)}`;
@@ -139,16 +140,38 @@ export function renderPanel(
   const curated = data.curated.get(peak.id);
   const body = h('div', { class: 'panel-body' });
   const tabLink = (id: Tab, label: string) =>
-    h('a', { href: `#/peak/${peak.id}${id === 'routes' ? '' : '/conditions'}`, class: tab === id ? 'active' : '' }, label);
+    h('a', { href: `#/peak/${peak.id}${id === 'routes' ? '' : `/${id}`}`, class: tab === id ? 'active' : '' }, label);
 
   el.replaceChildren(
     h('a', { class: 'close', href: '#/', 'aria-label': 'Close' }, '×'),
     h('h2', {}, peak.name),
     h('p', { class: 'muted' }, peak.elevation ? `${peak.elevation} m` : 'Height not recorded'),
-    h('nav', { class: 'tabs' }, tabLink('routes', 'Routes'), tabLink('conditions', 'Conditions')),
+    h(
+      'nav',
+      { class: 'tabs' },
+      tabLink('routes', 'Routes'),
+      tabLink('conditions', 'Conditions'),
+      peak.hasRoutes && tabLink('history', 'History'),
+      tabLink('notes', 'Notes'),
+    ),
     body,
   );
   el.hidden = false;
+
+  if (tab === 'notes') return renderNotes(body, peak);
+
+  if (tab === 'history') {
+    const entry = data.history.get(peak.id);
+    if (!entry) {
+      body.append(h('p', {}, 'No history has been compiled for this peak yet.'));
+      return;
+    }
+    body.append(
+      list(entry.items),
+      h('p', { class: 'sources' }, 'Summarised from ', ...entry.sources.map((url) => link(url, 'Wikipedia')), ' (CC BY-SA 4.0).'),
+    );
+    return;
+  }
 
   if (tab === 'routes') {
     body.append(

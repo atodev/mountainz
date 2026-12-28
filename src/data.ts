@@ -4,6 +4,8 @@ import type { CuratedPeak, Peak, Route } from './types.ts';
 export interface Data {
   peaks: Map<number, Peak>;
   curated: Map<number, CuratedPeak>;
+  /** Short history of peaks with routes, by peak id. */
+  history: Map<number, { items: string[]; sources: string[] }>;
   /** OpenStreetMap tracks by route id. */
   tracks: Map<string, { km: number; lines: Line[] }>;
 }
@@ -30,10 +32,11 @@ async function getJson(path: string): Promise<any> {
 }
 
 export async function loadData(): Promise<Data> {
-  const [geo, routes, lines] = await Promise.all([
+  const [geo, routes, lines, past] = await Promise.all([
     getJson('data/peaks.geojson'),
     getJson('data/routes.json'),
     getJson('data/tracks.geojson'),
+    getJson('data/history.json'),
   ]);
   const peaks = new Map<number, Peak>(
     geo.features.map((f: any) => [
@@ -45,7 +48,8 @@ export async function loadData(): Promise<Data> {
   const tracks: Data['tracks'] = new Map(
     lines.features.map((f: any) => [f.properties.routeId, { km: f.properties.km, lines: f.geometry.coordinates }]),
   );
-  return { peaks, curated, tracks };
+  const history: Data['history'] = new Map(Object.entries(past).map(([id, entry]: [string, any]) => [Number(id), entry]));
+  return { peaks, curated, tracks, history };
 }
 
 export function findRoute(data: Data, routeId: string): { peak: Peak; route: Route } | null {

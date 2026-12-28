@@ -8,6 +8,7 @@ title: Data and licences
 | Background map | [OpenTopoMap](https://opentopomap.org/) | CC-BY-SA |
 | Forecast | [Open-Meteo](https://open-meteo.com/) | CC BY 4.0; free tier is non-commercial |
 | Routes | Compiled by hand from the pages linked on each route | Facts only; see each source |
+| Peak history | Summarised from Wikipedia, linked on each peak | CC BY-SA 4.0 |
 
 Peaks and tracks are a snapshot, refreshed only when a developer runs the fetch scripts. The forecast is fetched live.
 

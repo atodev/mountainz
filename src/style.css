@@ -26,6 +26,11 @@ button, .button { cursor: pointer; text-decoration: none; display: inline-block;
 .swatch { display: inline-block; width: 22px; border-top: 4px dashed; vertical-align: middle; margin-right: 8px; }
 .swatch.osm { color: #d9480f; }
 .swatch.gpx { color: #1d4ed8; }
+form.notes { grid-template-columns: 1fr; }
+.note-entry { border-top: 1px solid #dde3e9; margin-top: 14px; }
+.note-entry h3 { margin-bottom: 0; font-size: 15px; }
+.note-entry p { white-space: pre-wrap; overflow-wrap: anywhere; }
+.panel-body > ul li { margin-bottom: 8px; }
 .grade { margin: 2px 0; font-weight: 600; }
 dl { display: grid; grid-template-columns: auto 1fr; gap: 3px 10px; }
 dt { color: #5c6b7a; }

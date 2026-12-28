@@ -29,7 +29,8 @@ async function start() {
     if (view === 'peak') {
       const peak = data.peaks.get(Number(id));
       if (peak) {
-        const tab = sub === 'conditions' ? 'conditions' : 'routes';
+        const tab =
+          sub === 'conditions' || sub === 'notes' || (sub === 'history' && peak.hasRoutes) ? sub : 'routes';
         renderPanel(panel, data, peak, tab, sub === 'route' ? routeId : null, route);
         if (!tracks.length) map.focus(peak);
         return;
