@@ -9,7 +9,12 @@
     "preview": "vite preview",
     "test": "vitest run",
     "fetch-peaks": "node scripts/fetch-peaks.ts",
-    "fetch-tracks": "node scripts/fetch-tracks.ts"
+    "fetch-tracks": "node scripts/fetch-tracks.ts",
+    "postinstall": "npm install --prefix website",
+    "predev": "npm run docs:build",
+    "prebuild": "npm run docs:build",
+    "docs:build": "npm run build --prefix website",
+    "docs:dev": "npm run start --prefix website"
   },
   "dependencies": {
     "maplibre-gl": "^6.23.1"

@@ -2,12 +2,14 @@
 
 A map of New Zealand peaks with route grades, summit forecasts and a climb planner. For personal, non-commercial use.
 
-    npm install
+    npm install          # app and documentation
     npm run dev          # development server
     npm test
     npm run build        # static site in dist/
     npm run fetch-peaks  # refresh peaks from OpenStreetMap
     npm run fetch-tracks # refresh walking tracks from OpenStreetMap
+
+The **Docs** button in the app opens the documentation (Docusaurus, in `website/`), built into `/docs/`. Use `npm run docs:dev` while editing it.
 
 ## Data
 
