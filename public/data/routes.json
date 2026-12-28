@@ -1,0 +1,654 @@
+{
+ "compiled": "2026-12-28",
+ "peaks": [
+  {
+   "id": 2625064349,
+   "name": "Aoraki / Mount Cook",
+   "routes": [
+    {
+     "id": "aoraki-linda",
+     "name": "Linda Glacier",
+     "grade": "3+",
+     "system": "nz-alpine",
+     "time": "15–18 hour round trip from Plateau Hut",
+     "hours": 18,
+     "months": [
+      10,
+      11,
+      12
+     ],
+     "hut": "Plateau Hut",
+     "approach": "Usually by ski plane or helicopter to Plateau Hut.",
+     "hazards": [
+      "Avalanche, rockfall and icefall",
+      "Heavily crevassed from December onwards"
+     ],
+     "sources": [
+      "https://alpineguides.co.nz/trips/aoraki-mount-cook",
+      "https://www.summitpost.org/aoraki-cook/150306"
+     ],
+     "verified": true,
+     "glacier": true
+    },
+    {
+     "id": "aoraki-zurbriggen",
+     "name": "Zurbriggen Ridge",
+     "grade": "3+",
+     "system": "nz-alpine",
+     "time": null,
+     "hours": null,
+     "months": [],
+     "hut": "Plateau Hut",
+     "approach": null,
+     "hazards": [],
+     "sources": [
+      "https://www.summitpost.org/aoraki-cook/150306"
+     ],
+     "verified": true,
+     "glacier": true
+    },
+    {
+     "id": "aoraki-east",
+     "name": "East Ridge",
+     "grade": "4",
+     "system": "nz-alpine",
+     "time": null,
+     "hours": null,
+     "months": [],
+     "hut": null,
+     "approach": null,
+     "hazards": [],
+     "sources": [
+      "https://www.summitpost.org/aoraki-cook/150306"
+     ],
+     "verified": true,
+     "glacier": true
+    }
+   ],
+   "note": "Aoraki is sacred to Ngāi Tahu. Do not stand on the summit itself; stop a few steps below."
+  },
+  {
+   "id": 2625064353,
+   "name": "Te Horokōau / Mount Tasman",
+   "routes": [
+    {
+     "id": "tasman-silberhorn",
+     "name": "Silberhorn Arête",
+     "grade": "3+",
+     "system": "nz-alpine",
+     "time": "16–20 hour round trip",
+     "hours": 20,
+     "months": [
+      12,
+      1,
+      2,
+      3
+     ],
+     "hut": "Plateau Hut",
+     "approach": null,
+     "hazards": [
+      "Long, very exposed ridge",
+      "Heavy cornicing possible"
+     ],
+     "sources": [
+      "https://www.summitpost.org/mount-tasman/150454"
+     ],
+     "verified": true,
+     "glacier": true
+    },
+    {
+     "id": "tasman-north-shoulder",
+     "name": "North Shoulder",
+     "grade": "3+",
+     "system": "nz-alpine",
+     "time": null,
+     "hours": null,
+     "months": [
+      11,
+      12,
+      1,
+      2
+     ],
+     "hut": "Pioneer Hut",
+     "approach": null,
+     "hazards": [
+      "Exposed technical ice climbing",
+      "Bergschrund below the summit ridge"
+     ],
+     "sources": [
+      "https://www.summitpost.org/mount-tasman/150454",
+      "https://aspiringguides.com/trips/mounttasmanascent"
+     ],
+     "verified": true,
+     "glacier": true
+    }
+   ],
+   "note": "Sources ask climbers not to stand on the summit, out of respect for Māori."
+  },
+  {
+   "id": 2123268119,
+   "name": "Mount Aspiring / Tititea",
+   "routes": [
+    {
+     "id": "aspiring-nw",
+     "name": "North West Ridge",
+     "grade": "2+",
+     "system": "nz-alpine",
+     "time": "10–12 hours return from Colin Todd Hut",
+     "hours": 12,
+     "months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+     ],
+     "hut": "Colin Todd Hut",
+     "approach": "Fly to Bevan Col, or walk in from the Matukituki Valley.",
+     "hazards": [
+      "Lower section uses the Ramp (40° snow) or Shipowner Ridge"
+     ],
+     "sources": [
+      "https://alpineguides.co.nz/trips/mount-aspiring"
+     ],
+     "verified": true,
+     "glacier": true
+    },
+    {
+     "id": "aspiring-sw",
+     "name": "South West Ridge",
+     "grade": "3+",
+     "system": "nz-alpine",
+     "time": "12–14 hours total",
+     "hours": 14,
+     "months": [
+      10,
+      11,
+      12,
+      1
+     ],
+     "hut": "Bivouac at about 2,200 m",
+     "approach": null,
+     "hazards": [
+      "Exposed couloir; snow conditions change"
+     ],
+     "sources": [
+      "https://alpineguides.co.nz/trips/mount-aspiring"
+     ],
+     "verified": true,
+     "glacier": true
+    }
+   ]
+  },
+  {
+   "id": 470243351,
+   "name": "Mount Sefton",
+   "routes": [
+    {
+     "id": "sefton-west",
+     "name": "Scott Creek / West Ridge",
+     "grade": "2+",
+     "system": "nz-alpine",
+     "time": null,
+     "hours": null,
+     "months": [],
+     "hut": "Welcome Flat Hut or a bivouac on Welcome Pass",
+     "approach": "From the West Coast up the Copland Valley.",
+     "hazards": [
+      "Cloud and mist can come in quickly",
+      "Wet snow avalanches"
+     ],
+     "sources": [
+      "https://www.summitpost.org/mount-sefton/789067"
+     ],
+     "verified": true,
+     "glacier": true
+    },
+    {
+     "id": "sefton-frind",
+     "name": "Frind Route",
+     "grade": "3+",
+     "system": "nz-alpine",
+     "time": null,
+     "hours": null,
+     "months": [],
+     "hut": null,
+     "approach": null,
+     "hazards": [],
+     "sources": [
+      "https://www.summitpost.org/mount-sefton/789067"
+     ],
+     "verified": true,
+     "glacier": true
+    },
+    {
+     "id": "sefton-north",
+     "name": "North Ridge",
+     "grade": "3+",
+     "system": "nz-alpine",
+     "time": null,
+     "hours": null,
+     "months": [],
+     "hut": "Douglas Rock Hut",
+     "approach": "Starts about 15 minutes up the Copland Track from the hut; 2,000 m of climbing.",
+     "hazards": [],
+     "sources": [
+      "https://www.summitpost.org/mount-sefton/789067"
+     ],
+     "verified": true,
+     "glacier": true
+    }
+   ]
+  },
+  {
+   "id": 470243913,
+   "name": "Malte Brun",
+   "routes": [
+    {
+     "id": "malte-west",
+     "name": "West Ridge",
+     "grade": "3",
+     "system": "nz-alpine",
+     "time": "10–14 hours return from the high camp",
+     "hours": 14,
+     "months": [
+      12,
+      1,
+      2,
+      3,
+      4
+     ],
+     "hut": "No nearby hut; tent or bivouac",
+     "approach": "Fly to the upper Tasman, or walk in (up to 2 days).",
+     "hazards": [
+      "Crevassed glacier approach and exit",
+      "Knife-edge \"Cheval\" ridge",
+      "Abseil descent"
+     ],
+     "sources": [
+      "https://alpineguides.co.nz/trips/malte-brun"
+     ],
+     "verified": true,
+     "glacier": true
+    },
+    {
+     "id": "malte-nw",
+     "name": "Northwest Face",
+     "grade": "3+",
+     "system": "nz-alpine",
+     "time": null,
+     "hours": null,
+     "months": [],
+     "hut": "Camp near Malte Brun Pass",
+     "approach": null,
+     "hazards": [],
+     "sources": [
+      "https://www.summitpost.org/malte-brun/155103"
+     ],
+     "verified": true,
+     "glacier": true
+    }
+   ]
+  },
+  {
+   "id": 4933531947,
+   "name": "Hochstetter Dome",
+   "routes": [
+    {
+     "id": "hochstetter",
+     "name": "Standard ascent",
+     "grade": "2",
+     "system": "nz-alpine",
+     "time": "6–8 hour round trip",
+     "hours": 8,
+     "months": [],
+     "hut": "Tasman Saddle or Kelman Hut",
+     "approach": "Fly in from Mount Cook Airport.",
+     "hazards": [
+      "Serious glaciated terrain with crevasses"
+     ],
+     "sources": [
+      "https://alpineguides.co.nz/trips/hochstetter-dome"
+     ],
+     "verified": true,
+     "glacier": true
+    }
+   ]
+  },
+  {
+   "id": 4920365601,
+   "name": "The Footstool",
+   "routes": [
+    {
+     "id": "footstool",
+     "name": "Guided ascent line from Sefton Bivouac",
+     "grade": "2+",
+     "system": "nz-alpine",
+     "time": "11–14 hour summit day",
+     "hours": 14,
+     "months": [
+      10,
+      11,
+      12,
+      1
+     ],
+     "hut": "Sefton Bivouac",
+     "approach": "Walk from the Hooker Valley track, 3–4 hours to the bivouac.",
+     "hazards": [
+      "Crevasses and bergschrunds on the Eugenie Glacier",
+      "Rockfall in mild or thawing conditions",
+      "Route usually cut off during December"
+     ],
+     "sources": [
+      "https://alpineguides.co.nz/trips/footstool"
+     ],
+     "verified": true,
+     "glacier": true
+    }
+   ]
+  },
+  {
+   "id": 4931758364,
+   "name": "Dixon Peak",
+   "routes": [
+    {
+     "id": "dixon",
+     "name": "Ascent from Plateau Hut",
+     "grade": null,
+     "system": "nz-alpine",
+     "time": "8–12 hour ascent",
+     "hours": 12,
+     "months": [
+      11,
+      12,
+      1,
+      2
+     ],
+     "hut": "Plateau Hut",
+     "approach": "Fly in from Mount Cook Airport.",
+     "hazards": [
+      "Schrund crossing and steep snow couloir"
+     ],
+     "sources": [
+      "https://aspiringguides.com/trips/mountdixonascent"
+     ],
+     "verified": true,
+     "glacier": true
+    }
+   ]
+  },
+  {
+   "id": 4931758361,
+   "name": "Mount Haidinger",
+   "routes": [
+    {
+     "id": "haidinger",
+     "name": "Ascent from Pioneer Hut",
+     "grade": null,
+     "system": "nz-alpine",
+     "time": null,
+     "hours": null,
+     "months": [
+      12,
+      1,
+      2,
+      3
+     ],
+     "hut": "Pioneer Hut",
+     "approach": "Fly in from the West Coast.",
+     "hazards": [
+      "About 300 m of pitched rock, around Ewbank 12"
+     ],
+     "sources": [
+      "https://aspiringguides.com/trips/mounthaidingerascent"
+     ],
+     "verified": true,
+     "glacier": true
+    }
+   ]
+  },
+  {
+   "id": 4933531952,
+   "name": "Mount Walter",
+   "routes": [
+    {
+     "id": "walter",
+     "name": "Snow ridge ascent",
+     "grade": null,
+     "system": "nz-alpine",
+     "time": null,
+     "hours": null,
+     "months": [
+      11,
+      12,
+      1,
+      2
+     ],
+     "hut": "Tasman Saddle Hut",
+     "approach": "Fly in to the hut.",
+     "hazards": [
+      "Pitched technical snow ridge"
+     ],
+     "sources": [
+      "https://www.aspiringguides.com/trips/mountwalterascent"
+     ],
+     "verified": true,
+     "glacier": true
+    }
+   ]
+  },
+  {
+   "id": 60598224,
+   "name": "Mount Élie de Beaumont",
+   "routes": [
+    {
+     "id": "elie",
+     "name": "Standard ascent",
+     "grade": null,
+     "system": "nz-alpine",
+     "time": null,
+     "hours": null,
+     "months": [
+      11,
+      12,
+      1,
+      2
+     ],
+     "hut": null,
+     "approach": null,
+     "hazards": [],
+     "sources": [
+      "https://aspiringguides.com/trips/mountdixonascent"
+     ],
+     "verified": false,
+     "glacier": true
+    }
+   ]
+  },
+  {
+   "id": 4931763422,
+   "name": "Minarets",
+   "routes": [
+    {
+     "id": "minarets",
+     "name": "Original route",
+     "grade": "1+",
+     "system": "nz-alpine",
+     "time": null,
+     "hours": null,
+     "months": [],
+     "hut": null,
+     "approach": null,
+     "hazards": [],
+     "sources": [
+      "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/minarets"
+     ],
+     "verified": false,
+     "glacier": true
+    }
+   ]
+  },
+  {
+   "id": 526617446,
+   "name": "Taranaki Maunga",
+   "routes": [
+    {
+     "id": "taranaki-summit",
+     "name": "Summit Climb from North Egmont",
+     "grade": null,
+     "system": "walk",
+     "time": "Allow 9 hours return",
+     "hours": 9,
+     "months": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "hut": "Tahurangi Lodge (private day shelter)",
+     "approach": "Start at North Egmont (946 m).",
+     "hazards": [
+      "Slipping on ice is the main cause of death",
+      "Ice in the crater all year",
+      "Rockfall and avalanche",
+      "No water on the track",
+      "May to December needs mountaineering skills and equipment"
+     ],
+     "sources": [
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/taranaki/places/te-papa-kura-o-taranaki/things-to-do/tracks/taranaki-maunga-summit-climb/"
+     ],
+     "verified": true,
+     "glacier": false
+    }
+   ],
+   "note": "Taranaki Maunga is a tupuna for Taranaki Māori. Do not stand on the summit peak, or camp, cook or toilet in the summit area."
+  },
+  {
+   "id": 2267875635,
+   "name": "Tahurangi (Ruapehu)",
+   "routes": [
+    {
+     "id": "ruapehu-skyline",
+     "name": "Skyline Ridge from Tūroa",
+     "grade": "1",
+     "system": "nz-alpine",
+     "time": "1.25–1.5 hours from the top of the ski lifts",
+     "hours": null,
+     "months": [],
+     "hut": null,
+     "approach": null,
+     "hazards": [
+      "Active volcano: check the alert level first",
+      "Avalanche terrain on all summit routes",
+      "No marked track"
+     ],
+     "sources": [
+      "https://summitpost.org/mount-ruapehu/153697",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/"
+     ],
+     "verified": true,
+     "glacier": false
+    }
+   ],
+   "note": "Iwi ask visitors not to summit the mountains in Tongariro National Park, and DOC discourages entering summit hazard zones."
+  },
+  {
+   "id": 296288099,
+   "name": "Mount Ngāuruhoe",
+   "routes": [],
+   "note": "Iwi ask visitors not to summit the mountains in Tongariro National Park, so no routes are listed here."
+  },
+  {
+   "id": 4255559578,
+   "name": "Tapuae-o-Uenuku",
+   "routes": [
+    {
+     "id": "tapuae-hodder",
+     "name": "Hodder River",
+     "grade": null,
+     "system": "walk",
+     "time": "Usually a 3 day trip; hut to summit and back may take about 10 hours",
+     "hours": 10,
+     "months": [],
+     "hut": "Hodder Huts",
+     "approach": "About 6 hours up the Hodder River from the road; crosses private farmland, so arrange access first.",
+     "hazards": [
+      "50–80 river crossings; impassable after heavy rain",
+      "Steep snow or scree near the top",
+      "Avalanche prone slopes; axe and crampons unless late summer"
+     ],
+     "sources": [
+      "https://www.summitpost.org/tapuae-o-uenuku/154568"
+     ],
+     "verified": true,
+     "glacier": false
+    }
+   ]
+  },
+  {
+   "id": 165036182,
+   "name": "Avalanche Peak",
+   "routes": [
+    {
+     "id": "avalanche-track",
+     "name": "Avalanche Peak Track",
+     "grade": null,
+     "system": "walk",
+     "time": "About 3–3.5 hours up",
+     "hours": null,
+     "months": [],
+     "hut": null,
+     "approach": "Starts behind the DOC centre in Arthur's Pass.",
+     "hazards": [],
+     "sources": [
+      "https://www.summitpost.org/avalanche-peak/152580"
+     ],
+     "verified": true,
+     "glacier": false
+    },
+    {
+     "id": "avalanche-scotts",
+     "name": "Scott's Track",
+     "grade": null,
+     "system": "walk",
+     "time": null,
+     "hours": null,
+     "months": [],
+     "hut": null,
+     "approach": "Less steep; starts opposite the Devils Punchbowl waterfall sign.",
+     "hazards": [],
+     "sources": [
+      "https://www.summitpost.org/avalanche-peak/152580"
+     ],
+     "verified": true,
+     "glacier": false
+    }
+   ]
+  },
+  {
+   "id": 1489965346,
+   "name": "Mount Rolleston",
+   "routes": [
+    {
+     "id": "rolleston-rome",
+     "name": "Rome Ridge",
+     "grade": "2",
+     "system": "nz-alpine",
+     "time": null,
+     "hours": null,
+     "months": [],
+     "hut": null,
+     "approach": "Can be climbed in a day from Arthur's Pass.",
+     "hazards": [],
+     "sources": [
+      "https://ttc.org.nz/TripReports/2009-10-23-RomeRidge-MtRolleston"
+     ],
+     "verified": false,
+     "glacier": false
+    }
+   ]
+  }
+ ]
+}

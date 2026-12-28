@@ -1,0 +1,1 @@
+write an app that draws a map of all the climbable mountains in NZ the on-click of the mountain creates a margin with the routes and their difficulty, a conditions segment that states the current condidions and weather and planner page to setup a climb with suggested requirements.
