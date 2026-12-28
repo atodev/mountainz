@@ -5,6 +5,10 @@ title: Introduction
 
 NZ Mountains is a web app for looking up New Zealand peaks and planning climbs. It runs in your browser, with no account or server.
 
+![Aoraki / Mount Cook, snow-covered, above the Hooker Valley and its glacier lake](./img/aoraki-mount-cook.jpg)
+
+*Aoraki / Mount Cook from the track to Mueller Hut. Photo by [Michal Klajban](https://commons.wikimedia.org/wiki/File:Aoraki_-_Mt_Cook,_Aoraki_-_Mount_Cook_National_Park,_New_Zealand.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), resized.*
+
 It gives you:
 
 - a [map](./map.md) of named peaks
